@@ -28,33 +28,24 @@ export default async function Image() {
           flexDirection: "column",
           alignItems: "center",
           justifyContent: "center",
-          background: "radial-gradient(circle at 50% 38%, #FFFDF9 0%, #FAF6EE 58%, #EFE5D3 100%)",
-          color: "#2B1D12",
+          background: "linear-gradient(135deg, #FFFDF8 0%, #FFF1D0 55%, #FDE0A6 100%)",
+          color: "#1F140B",
           fontFamily: "sans-serif",
           position: "relative",
         }}
       >
-        {/* Subtle Warm Editorial Frame */}
+        {/* Warm Golden Outer Frame */}
         <div
           style={{
             position: "absolute",
             inset: "22px",
             borderRadius: "32px",
-            border: "2px solid rgba(213, 196, 166, 0.7)",
-            display: "flex",
-          }}
-        />
-        <div
-          style={{
-            position: "absolute",
-            inset: "32px",
-            borderRadius: "24px",
-            border: "1px solid rgba(46, 59, 43, 0.14)",
+            border: "3px solid rgba(180, 120, 30, 0.35)",
             display: "flex",
           }}
         />
 
-        {/* Center Safe Zone (clean in both WhatsApp 1:1 crop and 1200x630 wide cards) */}
+        {/* Center Safe Zone (optimized for both 1:1 WhatsApp crop & 1200x630 wide cards) */}
         <div
           style={{
             display: "flex",
@@ -62,26 +53,26 @@ export default async function Image() {
             alignItems: "center",
             justifyContent: "center",
             textAlign: "center",
-            width: "560px",
-            gap: "24px",
+            width: "580px",
+            gap: "20px",
           }}
         >
-          {/* Elevated Warm-White Logo Frame */}
+          {/* Bright White Elevated Logo Frame */}
           {logoDataUrl && (
             <div
               style={{
                 display: "flex",
-                padding: "14px",
-                borderRadius: "46px",
+                padding: "12px",
+                borderRadius: "44px",
                 background: "#FFFFFF",
-                border: "2px solid #E2D5BE",
-                boxShadow: "0 20px 50px rgba(59, 40, 24, 0.12)",
+                border: "3px solid #E6C88A",
+                boxShadow: "0 18px 45px rgba(120, 72, 12, 0.16)",
               }}
             >
               <img
                 src={logoDataUrl}
-                width={250}
-                height={250}
+                width={260}
+                height={260}
                 style={{
                   borderRadius: "34px",
                   objectFit: "cover",
@@ -90,7 +81,7 @@ export default async function Image() {
             </div>
           )}
 
-          {/* Crisp High-Contrast Typography */}
+          {/* High-Contrast Bold Typography */}
           <div
             style={{
               display: "flex",
@@ -101,11 +92,11 @@ export default async function Image() {
           >
             <div
               style={{
-                fontSize: "64px",
-                fontWeight: 800,
+                fontSize: "72px",
+                fontWeight: 900,
                 letterSpacing: "-0.03em",
-                color: "#2B1D12",
-                lineHeight: 1.05,
+                color: "#1F140B",
+                lineHeight: 1.0,
               }}
             >
               ShubDeep Labs
@@ -114,15 +105,14 @@ export default async function Image() {
             <div
               style={{
                 display: "flex",
-                padding: "10px 28px",
+                padding: "10px 32px",
                 borderRadius: "999px",
-                background: "#CFE3D2",
-                border: "1.5px solid #2E3B2B",
-                fontSize: "24px",
+                background: "#1B4332",
+                fontSize: "28px",
                 fontWeight: 800,
-                letterSpacing: "0.1em",
+                letterSpacing: "0.08em",
                 textTransform: "uppercase",
-                color: "#2E3B2B",
+                color: "#FFFFFF",
               }}
             >
               WEB • AI • SAAS
