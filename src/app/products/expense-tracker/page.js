@@ -20,14 +20,14 @@ export const metadata = {
     description: "Real-time AI financial tracking, budget pacing analysis, and category spending reports.",
     url: "https://shubh-deep-labs.vercel.app/products/expense-tracker",
     siteName: "ShubDeep Labs",
-    images: [{ url: "https://shubh-deep-labs.vercel.app/logo.jpg", width: 800, height: 800, alt: "AI Expense Tracker Product" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "AI Expense Tracker Product" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "AI Expense Tracker | ShubDeep Labs Product",
     description: "Financial analytics and AI-powered expense tracking software.",
-    images: ["https://shubh-deep-labs.vercel.app/logo.jpg"],
+    images: ["/twitter-image"],
   },
 };
 

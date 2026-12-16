@@ -24,14 +24,14 @@ export const metadata = {
     description: "Full-suite software development services engineered for startups, enterprises, hospitals, and global clients.",
     url: "https://shubh-deep-labs.vercel.app/services",
     siteName: "ShubDeep Labs",
-    images: [{ url: "https://shubh-deep-labs.vercel.app/logo.jpg", width: 800, height: 800, alt: "ShubDeep Labs Services Hub" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "ShubDeep Labs Services Hub" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Enterprise Software Services Hub | ShubDeep Labs",
     description: "Custom web development, enterprise software, AI solutions, mobile apps, and UI/UX design.",
-    images: ["https://shubh-deep-labs.vercel.app/logo.jpg"],
+    images: ["/twitter-image"],
   },
 };
 

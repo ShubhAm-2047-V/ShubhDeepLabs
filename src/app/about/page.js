@@ -21,14 +21,14 @@ export const metadata = {
     description: "Engineering high-performance software, cloud systems, and custom AI agents for global clients.",
     url: "https://shubh-deep-labs.vercel.app/about",
     siteName: "ShubDeep Labs",
-    images: [{ url: "https://shubh-deep-labs.vercel.app/logo.jpg", width: 800, height: 800, alt: "About ShubDeep Labs" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "About ShubDeep Labs" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "About ShubDeep Labs | Software Agency",
     description: "Learn about our engineering principles, SLA commitments, and custom software solutions.",
-    images: ["https://shubh-deep-labs.vercel.app/logo.jpg"],
+    images: ["/twitter-image"],
   },
 };
 

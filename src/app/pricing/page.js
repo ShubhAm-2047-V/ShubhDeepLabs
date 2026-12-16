@@ -23,14 +23,14 @@ export const metadata = {
     description: "Transparent pricing and interactive scope builder for software engineering solutions.",
     url: "https://shubh-deep-labs.vercel.app/pricing",
     siteName: "ShubDeep Labs",
-    images: [{ url: "https://shubh-deep-labs.vercel.app/logo.jpg", width: 800, height: 800, alt: "ShubDeep Labs Commercial Pricing" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "ShubDeep Labs Commercial Pricing" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Commercial Pricing Matrix | ShubDeep Labs",
     description: "Interactive scope estimator and transparent software development pricing.",
-    images: ["https://shubh-deep-labs.vercel.app/logo.jpg"],
+    images: ["/twitter-image"],
   },
 };
 

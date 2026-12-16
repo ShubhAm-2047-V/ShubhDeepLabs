@@ -21,14 +21,14 @@ export const metadata = {
     description: "Deep-dive case studies on SaaS engineering, custom AI agents, and high-volume web portals.",
     url: "https://shubh-deep-labs.vercel.app/case-studies",
     siteName: "ShubDeep Labs",
-    images: [{ url: "https://shubh-deep-labs.vercel.app/logo.jpg", width: 800, height: 800, alt: "ShubDeep Labs Case Studies" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "ShubDeep Labs Case Studies" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "In-Depth B2B Software Case Studies | ShubDeep Labs",
     description: "Technical case studies detailing enterprise cloud migrations and custom AI indexing.",
-    images: ["https://shubh-deep-labs.vercel.app/logo.jpg"],
+    images: ["/twitter-image"],
   },
 };
 

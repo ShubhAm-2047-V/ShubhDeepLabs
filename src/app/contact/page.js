@@ -21,14 +21,14 @@ export const metadata = {
     description: "Connect directly with our software engineering team to discuss your web application, SaaS, or AI project.",
     url: "https://shubh-deep-labs.vercel.app/contact",
     siteName: "ShubDeep Labs",
-    images: [{ url: "https://shubh-deep-labs.vercel.app/logo.jpg", width: 800, height: 800, alt: "Contact ShubDeep Labs" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Contact ShubDeep Labs" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Contact Desk | ShubDeep Labs",
     description: "Schedule a discovery call or request a custom software development estimate.",
-    images: ["https://shubh-deep-labs.vercel.app/logo.jpg"],
+    images: ["/twitter-image"],
   },
 };
 

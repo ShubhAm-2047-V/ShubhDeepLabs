@@ -18,14 +18,14 @@ export const metadata = {
     description: "Track project milestones, access source code repositories, and view SLA status.",
     url: "https://shubh-deep-labs.vercel.app/dashboard",
     siteName: "ShubDeep Labs",
-    images: [{ url: "https://shubh-deep-labs.vercel.app/logo.jpg", width: 800, height: 800, alt: "ShubDeep Labs Client Dashboard" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "ShubDeep Labs Client Dashboard" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Client Dashboard | ShubDeep Labs",
     description: "Client workspace for tracking custom software development projects.",
-    images: ["https://shubh-deep-labs.vercel.app/logo.jpg"],
+    images: ["/twitter-image"],
   },
 };
 

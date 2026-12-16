@@ -20,14 +20,14 @@ export const metadata = {
     description: "Enterprise conversational AI chatbot engine trained on custom business knowledge bases.",
     url: "https://shubh-deep-labs.vercel.app/products/chatbot",
     siteName: "ShubDeep Labs",
-    images: [{ url: "https://shubh-deep-labs.vercel.app/logo.jpg", width: 800, height: 800, alt: "AI Support Chatbot Engine Product" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "AI Support Chatbot Engine Product" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "AI Support Chatbot Engine Product | ShubDeep Labs",
     description: "Conversational AI chatbot software product for business customer service.",
-    images: ["https://shubh-deep-labs.vercel.app/logo.jpg"],
+    images: ["/twitter-image"],
   },
 };
 

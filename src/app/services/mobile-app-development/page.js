@@ -24,14 +24,14 @@ export const metadata = {
     description: "Production-grade mobile applications built for iOS and Android. High performance, offline synchronization, and seamless app store releases.",
     url: "https://shubh-deep-labs.vercel.app/services/mobile-app-development",
     siteName: "ShubDeep Labs",
-    images: [{ url: "https://shubh-deep-labs.vercel.app/logo.jpg", width: 800, height: 800, alt: "Mobile App Development Services" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Mobile App Development Services" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Mobile App Development Services | ShubDeep Labs",
     description: "Custom mobile app development for startups and enterprise clients across iOS and Android.",
-    images: ["https://shubh-deep-labs.vercel.app/logo.jpg"],
+    images: ["/twitter-image"],
   },
 };
 

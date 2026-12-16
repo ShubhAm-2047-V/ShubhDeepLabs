@@ -24,14 +24,14 @@ export const metadata = {
     description: "Enterprise e-commerce development company engineering headless storefronts, custom checkout pipelines, and international multi-currency stores.",
     url: "https://shubh-deep-labs.vercel.app/services/ecommerce-development",
     siteName: "ShubDeep Labs",
-    images: [{ url: "https://shubh-deep-labs.vercel.app/logo.jpg", width: 800, height: 800, alt: "Ecommerce Development Services" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Ecommerce Development Services" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Ecommerce Development Services | ShubDeep Labs",
     description: "Custom e-commerce platforms and high-converting storefronts built for global scale.",
-    images: ["https://shubh-deep-labs.vercel.app/logo.jpg"],
+    images: ["/twitter-image"],
   },
 };
 

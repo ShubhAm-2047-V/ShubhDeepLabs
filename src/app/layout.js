@@ -24,10 +24,10 @@ const geistMono = Geist_Mono({
 export const metadata = {
   metadataBase: new URL("https://shubh-deep-labs.vercel.app"),
   title: {
-    default: "ShubDeep Labs | Global Software Development & Custom AI Engineering Company",
+    default: "ShubDeep Labs | Custom Software, Web Apps & AI Solutions",
     template: "%s | ShubDeep Labs"
   },
-  description: "ShubDeep Labs is a premier global software development company delivering custom web applications, enterprise SaaS platforms, AI solutions, mobile apps, and cloud engineering for startups, enterprises, and international clients.",
+  description: "Global software engineering studio building custom Next.js web apps, enterprise SaaS, mobile apps, and AI agents with 100% source code ownership.",
   keywords: [
     "Software Development Company",
     "Website Development",
@@ -66,16 +66,16 @@ export const metadata = {
     },
   },
   openGraph: {
-    title: "ShubDeep Labs | Global Software Development & Custom AI Engineering Company",
-    description: "ShubDeep Labs is a premier global software development company delivering custom web applications, enterprise SaaS platforms, AI solutions, mobile apps, and cloud engineering.",
+    title: "ShubDeep Labs | Custom Software, Web Apps & AI Solutions",
+    description: "Custom Next.js web apps, enterprise SaaS platforms, mobile apps, and AI agents engineered for startups and global businesses.",
     url: "https://shubh-deep-labs.vercel.app",
     siteName: "ShubDeep Labs",
     images: [
       {
-        url: "https://shubh-deep-labs.vercel.app/logo.jpg",
-        width: 800,
-        height: 800,
-        alt: "ShubDeep Labs - Global Software Development Company Logo",
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "ShubDeep Labs — Custom Software, Web Apps & AI Solutions",
       },
     ],
     locale: "en_US",
@@ -83,9 +83,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ShubDeep Labs | Global Software Development & Custom AI Engineering Company",
-    description: "ShubDeep Labs is a premier global software development company delivering custom web applications, enterprise SaaS platforms, AI solutions, mobile apps, and cloud engineering.",
-    images: ["https://shubh-deep-labs.vercel.app/logo.jpg"],
+    title: "ShubDeep Labs | Custom Software, Web Apps & AI Solutions",
+    description: "Custom Next.js web apps, enterprise SaaS platforms, mobile apps, and AI agents engineered for startups and global businesses.",
+    images: ["/twitter-image"],
   },
 };
 

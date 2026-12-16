@@ -24,14 +24,14 @@ export const metadata = {
     description: "Production-ready software products engineered by ShubDeep Labs.",
     url: "https://shubh-deep-labs.vercel.app/products",
     siteName: "ShubDeep Labs",
-    images: [{ url: "https://shubh-deep-labs.vercel.app/logo.jpg", width: 800, height: 800, alt: "ShubDeep Labs Products Ecosystem" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "ShubDeep Labs Products Ecosystem" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Products Ecosystem Directory | ShubDeep Labs",
     description: "Production-ready AI tools, financial management, healthcare desks, and automation software.",
-    images: ["https://shubh-deep-labs.vercel.app/logo.jpg"],
+    images: ["/twitter-image"],
   },
 };
 

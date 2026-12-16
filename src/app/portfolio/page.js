@@ -21,14 +21,14 @@ export const metadata = {
     description: "Explore live enterprise software blueprints, SaaS case studies, and custom applications built by ShubDeep Labs.",
     url: "https://shubh-deep-labs.vercel.app/portfolio",
     siteName: "ShubDeep Labs",
-    images: [{ url: "https://shubh-deep-labs.vercel.app/logo.jpg", width: 800, height: 800, alt: "ShubDeep Labs Portfolio Showcase" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "ShubDeep Labs Portfolio Showcase" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Software Architecture Portfolio | ShubDeep Labs",
     description: "Enterprise software architecture showcase and live case-study demonstrations.",
-    images: ["https://shubh-deep-labs.vercel.app/logo.jpg"],
+    images: ["/twitter-image"],
   },
 };
 

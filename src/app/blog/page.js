@@ -20,14 +20,14 @@ export const metadata = {
     description: "In-depth engineering articles on full-stack web applications, AI LLM agents, and cloud scalability.",
     url: "https://shubh-deep-labs.vercel.app/blog",
     siteName: "ShubDeep Labs",
-    images: [{ url: "https://shubh-deep-labs.vercel.app/logo.jpg", width: 800, height: 800, alt: "ShubDeep Labs Blog" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "ShubDeep Labs Blog" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Tech Insights Blog | ShubDeep Labs",
     description: "Software engineering insights, Next.js architecture, and AI development articles.",
-    images: ["https://shubh-deep-labs.vercel.app/logo.jpg"],
+    images: ["/twitter-image"],
   },
 };
 

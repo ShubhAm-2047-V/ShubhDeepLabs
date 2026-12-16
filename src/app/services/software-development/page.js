@@ -24,14 +24,14 @@ export const metadata = {
     description: "Enterprise software development company building scalable SaaS platforms, microservices, and custom cloud applications.",
     url: "https://shubh-deep-labs.vercel.app/services/software-development",
     siteName: "ShubDeep Labs",
-    images: [{ url: "https://shubh-deep-labs.vercel.app/logo.jpg", width: 800, height: 800, alt: "Software Development Services" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Software Development Services" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Software Development Services | ShubDeep Labs",
     description: "Custom enterprise software development, cloud systems, and SaaS platform engineering.",
-    images: ["https://shubh-deep-labs.vercel.app/logo.jpg"],
+    images: ["/twitter-image"],
   },
 };
 

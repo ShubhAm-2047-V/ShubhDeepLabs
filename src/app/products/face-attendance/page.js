@@ -20,14 +20,14 @@ export const metadata = {
     description: "Biometric AI facial recognition attendance tracking software product.",
     url: "https://shubh-deep-labs.vercel.app/products/face-attendance",
     siteName: "ShubDeep Labs",
-    images: [{ url: "https://shubh-deep-labs.vercel.app/logo.jpg", width: 800, height: 800, alt: "Face Recognition Attendance Product" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Face Recognition Attendance Product" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Face Recognition Attendance Product | ShubDeep Labs",
     description: "AI facial recognition verification and attendance management system.",
-    images: ["https://shubh-deep-labs.vercel.app/logo.jpg"],
+    images: ["/twitter-image"],
   },
 };
 

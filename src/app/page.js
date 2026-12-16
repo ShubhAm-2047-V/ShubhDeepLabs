@@ -9,8 +9,8 @@ import ServiceFAQ from "@/components/ServiceFAQ";
 import ConsultationForm from "@/components/ConsultationForm";
 
 export const metadata = {
-  title: "ShubDeep Labs | Global Software Development & Custom AI Solutions",
-  description: "ShubDeep Labs is a premier global software development company delivering custom web applications, enterprise SaaS platforms, AI solutions, mobile apps, and cloud engineering.",
+  title: "ShubDeep Labs | Custom Software, Web Apps & AI Solutions",
+  description: "Global software engineering studio building custom Next.js web apps, enterprise SaaS, mobile apps, and AI agents with 100% source code ownership.",
   keywords: [
     "Software Development Company",
     "Global Software Agency",
@@ -26,18 +26,18 @@ export const metadata = {
     canonical: "https://shubh-deep-labs.vercel.app",
   },
   openGraph: {
-    title: "ShubDeep Labs | Global Software Development & Custom AI Solutions",
-    description: "Empowering startups, enterprises, and international clients with custom web applications, AI engineering, and scalable software systems.",
+    title: "ShubDeep Labs | Custom Software, Web Apps & AI Solutions",
+    description: "Custom Next.js web apps, enterprise SaaS platforms, mobile apps, and AI agents engineered for startups and global businesses.",
     url: "https://shubh-deep-labs.vercel.app",
     siteName: "ShubDeep Labs",
-    images: [{ url: "https://shubh-deep-labs.vercel.app/logo.jpg", width: 800, height: 800, alt: "ShubDeep Labs Global Software Agency" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "ShubDeep Labs — Custom Software, Web Apps & AI Solutions" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "ShubDeep Labs | Global Software Development & Custom AI Solutions",
-    description: "Enterprise custom software development, cloud systems, and AI engineering.",
-    images: ["https://shubh-deep-labs.vercel.app/logo.jpg"],
+    title: "ShubDeep Labs | Custom Software, Web Apps & AI Solutions",
+    description: "Custom Next.js web apps, enterprise SaaS platforms, mobile apps, and AI agents engineered for startups and global businesses.",
+    images: ["/twitter-image"],
   },
 };
 

@@ -24,14 +24,14 @@ export const metadata = {
     description: "Enterprise UI/UX design and web design services. Figma prototypes, design systems, micro-animations, and conversion rate optimization.",
     url: "https://shubh-deep-labs.vercel.app/services/ui-ux-design",
     siteName: "ShubDeep Labs",
-    images: [{ url: "https://shubh-deep-labs.vercel.app/logo.jpg", width: 800, height: 800, alt: "UI/UX Design Services" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "UI/UX Design Services" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "UI/UX Design Services | ShubDeep Labs",
     description: "Custom user interface and user experience design for enterprise web apps, SaaS, and mobile platforms.",
-    images: ["https://shubh-deep-labs.vercel.app/logo.jpg"],
+    images: ["/twitter-image"],
   },
 };
 

@@ -20,14 +20,14 @@ export const metadata = {
     description: "Enterprise hospital management and clinic queue scheduling software product.",
     url: "https://shubh-deep-labs.vercel.app/products/hospital-desk",
     siteName: "ShubDeep Labs",
-    images: [{ url: "https://shubh-deep-labs.vercel.app/logo.jpg", width: 800, height: 800, alt: "Hospital Management Core Desk Product" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Hospital Management Core Desk Product" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Hospital Desk Management Product | ShubDeep Labs",
     description: "Enterprise hospital desk management and healthcare SaaS solution.",
-    images: ["https://shubh-deep-labs.vercel.app/logo.jpg"],
+    images: ["/twitter-image"],
   },
 };
 

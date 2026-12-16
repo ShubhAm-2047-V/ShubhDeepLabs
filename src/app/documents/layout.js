@@ -16,14 +16,14 @@ export const metadata = {
     description: "Official enterprise business documents, SLA guides, capability statements, and technical brochures.",
     url: "https://shubh-deep-labs.vercel.app/documents",
     siteName: "ShubDeep Labs",
-    images: [{ url: "https://shubh-deep-labs.vercel.app/logo.jpg", width: 800, height: 800, alt: "ShubDeep Labs Documents Hub" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "ShubDeep Labs Documents Hub" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Business Documents & Capability Statement | ShubDeep Labs",
     description: "Enterprise PDF templates, technical brochures, and SLA guides for procurement.",
-    images: ["https://shubh-deep-labs.vercel.app/logo.jpg"],
+    images: ["/twitter-image"],
   },
 };
 

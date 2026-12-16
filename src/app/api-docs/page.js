@@ -20,14 +20,14 @@ export const metadata = {
     description: "RESTful API documentation and code snippets for integrating ShubDeep Labs AI services.",
     url: "https://shubh-deep-labs.vercel.app/api-docs",
     siteName: "ShubDeep Labs",
-    images: [{ url: "https://shubh-deep-labs.vercel.app/logo.jpg", width: 800, height: 800, alt: "ShubDeep Labs Developer API Docs" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "ShubDeep Labs Developer API Docs" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Developer API Documentation | ShubDeep Labs",
     description: "API specs and code samples for integration with ShubDeep Labs web services.",
-    images: ["https://shubh-deep-labs.vercel.app/logo.jpg"],
+    images: ["/twitter-image"],
   },
 };
 

@@ -24,14 +24,14 @@ export const metadata = {
     description: "Custom AI development services for business automation, RAG knowledge bases, intelligent LLM agents, and machine learning models.",
     url: "https://shubh-deep-labs.vercel.app/services/ai-development",
     siteName: "ShubDeep Labs",
-    images: [{ url: "https://shubh-deep-labs.vercel.app/logo.jpg", width: 800, height: 800, alt: "AI Development Services" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "AI Development Services" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "AI Development Services | ShubDeep Labs",
     description: "Enterprise artificial intelligence engineering, RAG document search, and LLM automation.",
-    images: ["https://shubh-deep-labs.vercel.app/logo.jpg"],
+    images: ["/twitter-image"],
   },
 };
 
